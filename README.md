@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Task Manager App
 
-## Getting Started
+A simple, minimal task manager built with a Nextjs and React Native for web app and mobile app. The app shows an interactive kanban board for moving tasks between `To Do`, `In Progress`, and `Done`. it stores tasks locally in sqlite database, keeps a trash bin for deleted items, and supports syncing between mobile and the web app over internal network by entering web device ip to mobile app.
 
-First, run the development server:
+## What it does
+
+- Kanban-style task workflow with drag-and-drop support (web)
+- Add tasks directly to any column
+- Open task details in a modal
+- Soft delete tasks and restore them from the trash
+- Mobile-to-web or web-to-Mobile sync with merge logic (last-write-wins)
+- Local storage for mobile persistence
+
+## Screenshots
+
+### Mobile
+
+![Mobile App Screenshot](screenshots/mobile_1.png)
+![Mobile App Screenshot](screenshots/mobile_2.png)
+![Mobile App Screenshot](screenshots/mobile_3.png)
+![Mobile App Screenshot](screenshots/mobile_4.png)
+
+
+### Web app
+
+![Web App Screenshot](screenshots/web.png)
+
+## Run the web app
+
+From the project root:
 
 ```bash
+cd website
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open `http://localhost:3000` in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Run the mobile app
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+mobile version supports expo you need to export an apk.
+find online tutorial for expo apk generation.
 
-## Learn More
+## Notes
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `npm install` is only required once when dependencies change.
+- The web project uses Next.js, Prisma, and a drag-and-drop kanban board.
+- The mobile project uses Expo, AsyncStorage, and a shared task sync workflow.
