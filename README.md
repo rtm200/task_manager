@@ -15,10 +15,10 @@ A simple, minimal task manager built with a Nextjs and React Native for web app 
 
 ### Mobile
 
-![Mobile App Screenshot](screenshots/mobile_1.png)
-![Mobile App Screenshot](screenshots/mobile_2.png)
-![Mobile App Screenshot](screenshots/mobile_3.png)
-![Mobile App Screenshot](screenshots/mobile_4.png)
+![Mobile App Screenshot](screenshots/mobile_1.jpg)
+![Mobile App Screenshot](screenshots/mobile_2.jpg)
+![Mobile App Screenshot](screenshots/mobile_3.jpg)
+![Mobile App Screenshot](screenshots/mobile_4.jpg)
 
 
 ### Web app
